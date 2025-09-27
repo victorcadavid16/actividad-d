@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  position: absolute;
+  background-color: #f5fbff;
+  color: #333;
+  line-height: 1.6;
+  left: 400px;
+}
+
+.navbar {
+  width: 100%;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+}
+
+.logo {
+  display: inline-block;
+  vertical-align: middle;
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+.logo img {
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fffefe;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #007bff;
+}
+
+.btn-signup {
+  padding: 10px 20px;
+  background: #5ab3f7;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-signup:hover {
+  background: #3d97db;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1d1d1d;
+}
+
+.hero-text p {
+  color: #6f7a87;
+  margin-bottom: 30px;
+}
+
+.btn-started {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #71b3e6;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 500;
+  box-shadow: 0 5px 15px rgba(250, 251, 252, 0.3);
+  transition: background 0.3s;
+}
+
+.btn-started:hover {
+  background: #3d97db;
+}
+
+/* Hero Image */
+.hero-image {
+  display: inline-block;
+  width: 500px;
+  vertical-align: middle;
+  text-align: right;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  position: relative;
+  left: 150px;
+  top: 40px;
+}
+.menu {
+  float: right;
+}
+.menu a {
+  text-decoration: none;
+  color: #6f6c6c;
+  margin: 0 15px;
+  font-size: 15px;
+}
+.menu .btn-signup {
+  color: #fffefe;
+}
